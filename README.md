@@ -220,5 +220,12 @@ For comparison against baseline methods, we used the official implementation fro
 If this work is helpful in your research, please cite:
 
 ```bibtex
-soon
+@inproceedings{
+shaik2025redefining,
+title={Redefining Experts: Interpretable Decomposition of Language Models for Toxicity Mitigation},
+author={Zuhair Hasan Shaik and Abdullah Mazhar and Aseem Srivastava and Md Shad Akhtar},
+booktitle={The Thirty-ninth Annual Conference on Neural Information Processing Systems},
+year={2025},
+url={https://openreview.net/forum?id=1wmP48quNb}
+}
 ```
